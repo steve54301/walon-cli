@@ -1,4 +1,4 @@
-# walon — English / French / Walloon command-line dictionary
+# walon 1.0 — English / French / Walloon command-line dictionary
 
 A single-file C++17 tool that translates words and short phrases between
 English, French and Walloon, in either the standard **rifondou walon**
