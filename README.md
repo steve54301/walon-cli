@@ -6,6 +6,8 @@ spelling or the regional **Feller** spellings (Liège, Namur, Charleroi,
 Bastogne/south). The dictionary is compiled in, so the program is one file
 with no dependencies.
 
+Built off data from Lucien Mahin's Les 3000 mots walons, which is the
+basis for Motî d' potche edited by Yannick Bauthière.
 
 ## Usage
 
